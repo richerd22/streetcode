@@ -1,0 +1,74 @@
+{
+ "name": "Street Code",
+ "titles": {},
+ "noticed": [
+  [
+   "Someone sprayed orange arrows on my sidewalk",
+   "/paint/#what-do-the-colors-mean"
+  ],
+  [
+   "There's a blue dot in the road",
+   "/hydrants/#what-does-a-blue-reflector-in-the-road-mean"
+  ],
+  [
+   "The hydrant has a green top",
+   "/hydrants/#what-do-the-colors-on-a-fire-hydrant-mean"
+  ],
+  [
+   "Purple glass in the sidewalk",
+   "/lids-grates/#what-are-the-purple-glass-circles-in-the-sidewalk"
+  ],
+  [
+   "A coil of cable, up on the wire",
+   "/utility-poles/#why-is-there-a-coil-of-cable-hanging-on-the-line-fiber-snowshoes"
+  ],
+  [
+   "Yellow bumps at the corner",
+   "/curbs/#what-are-the-bumps-at-the-bottom-of-a-curb-ramp-called"
+  ],
+  [
+   "A date stamped in the concrete",
+   "/sidewalks/#why-is-there-a-name-or-a-date-stamped-in-the-sidewalk"
+  ],
+  [
+   "The manhole is a work of art",
+   "/manhole-covers/#why-are-japan-s-manhole-covers-so-decorative"
+  ],
+  [
+   "A blue light on the traffic light",
+   "/signal-gear/#what-is-the-blue-light-on-top-of-a-traffic-light"
+  ],
+  [
+   "The road buzzed at me",
+   "/road-lines/#what-are-the-grooves-that-buzz-when-you-drift"
+  ],
+  [
+   "A tiny black box by the door",
+   "/fire-hardware/#what-is-the-small-black-box-by-a-building-door"
+  ],
+  [
+   "A brass disk that says do not disturb",
+   "/survey-marks/#what-is-the-round-brass-disk-in-the-sidewalk"
+  ]
+ ],
+ "headings": {},
+ "also": {},
+ "nextdoor": {
+  "sidewalks": [
+   {
+    "at": "what-are-the-faded-painted-ads-on-old-brick-walls",
+    "name": "The Neon",
+    "url": "https://neon.cold.fyi/painted/#what-is-a-ghost-sign-and-who-is-recording-them",
+    "text": "What is a ghost sign, and who is recording them?"
+   }
+  ],
+  "fire-hardware": [
+   {
+    "at": "what-is-the-red-box-on-a-pole-with-a-number-on-it",
+    "name": "The Alarm",
+    "url": "https://alarm.cold.fyi/boxes/#how-does-a-street-fire-alarm-box-work",
+    "text": "How does a street fire alarm box work?"
+   }
+  ]
+ }
+}

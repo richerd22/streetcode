@@ -412,12 +412,32 @@ em:first-child{color:var(--muted)}
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
 <style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
-<style>.use-note{display:block;margin:.6em 0 0}.use-note a{color:inherit}</style></head>
-<body><a class="skip" href="#start">Skip to the contents</a><div class="wrap"><div class="progress" id="progress" aria-hidden="true"></div><div class="mast"><span><a href="https://cold.fyi">cold.fyi</a> / <a href="/">Street Code</a></span><button class="theme-btn" id="theme-btn" type="button">Lights up</button></div>
+<style>.use-note{display:block;margin:.6em 0 0}.use-note a{color:inherit}</style><style id="find-css">.find-l{margin-left:auto;margin-right:1rem;font:600 .72rem/1 var(--f-mono,ui-monospace,monospace);letter-spacing:.08em;text-transform:uppercase;padding:.7rem 0;color:inherit;text-decoration:none}.find-l:hover{text-decoration:underline}
+.find{max-width:78rem;margin:clamp(1.8rem,4.5vw,3.2rem) auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));box-sizing:border-box;scroll-margin-top:1rem;color:var(--ink)}
+.wrap .find,.wrap>.find{padding-left:0;padding-right:0}
+.find h2{font-family:var(--f-display);font-weight:var(--fw,inherit);font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.08;margin:0 0 .9rem;color:var(--ink)}
+.fbox{display:flex;gap:.6rem;margin-bottom:1.1rem}
+#fq{flex:1;min-width:0;min-height:3.4rem;box-sizing:border-box;padding:.5rem 1rem;font:400 1.2rem/1.2 var(--f-body,Georgia,serif);color:var(--ink);background:var(--paper,var(--bg));border:3px solid var(--ink);border-radius:6px}
+#fq::placeholder{color:var(--muted,currentColor);opacity:1}
+#fr{min-height:3.4rem;padding:.5rem 1.1rem;border:3px solid var(--ink);border-radius:6px;background:var(--ink);color:var(--paper,var(--bg));font:600 .95rem/1 var(--f-body,Georgia,serif);cursor:pointer}
+#fq:focus-visible,#fr:focus-visible,#fn a:focus-visible,#fo a:focus-visible{outline:4px solid var(--find,var(--beam,#e6a800));outline-offset:2px}
+#fn{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:0 1.6rem}
+#fn li{margin:0;padding:0;border-top:2px solid var(--ink)}#fn li::before,#fo li::before{content:none}
+#fn a{display:flex;align-items:center;min-height:4.4rem;box-sizing:border-box;padding:.7rem 0;color:var(--ink);font:600 1.12rem/1.28 var(--f-body,Georgia,serif);text-decoration:none}
+#fn a:hover{text-decoration:underline;text-decoration-thickness:.16em;text-underline-offset:.2em;text-decoration-color:var(--find,var(--beam,#e6a800))}
+#fo{list-style:none;margin:0;padding:0}#fo li{margin:0;padding:0;border-top:1px solid var(--line,currentColor)}#fo a{display:block;padding:.9rem 0;color:var(--ink);text-decoration:none}#fo b{display:block;font:600 1.18rem/1.25 var(--f-body,Georgia,serif)}#fo a:hover b{text-decoration:underline}
+#fo span{display:block;margin-top:.25rem;color:var(--muted,currentColor);line-height:1.45}#fo mark{background:#ffd84a;color:#111;padding:0 .1em}#fo .fa a{font:600 .85rem/1.2 var(--f-mono,ui-monospace,monospace)}
+#fn[hidden],#fo[hidden]{display:none}.find .fsr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.nextdoor{border-left:4px solid var(--find,var(--beam,#e6a800));padding:.15rem 0 .15rem .9rem}
+h3[id]{scroll-margin-top:1.2rem}h3:target{text-decoration:underline;text-decoration-thickness:.18em;text-underline-offset:.2em;text-decoration-color:var(--find,var(--beam,#e6a800))}
+@media (max-width:560px){#fn{grid-template-columns:1fr 1fr;gap:0 1rem}#fn a{font-size:1rem}.fbox{flex-wrap:wrap}#fq{flex:1 0 100%}#fr{flex:1}}
+</style></head>
+<body><a class="skip" href="#start">Skip to the contents</a><div class="wrap"><div class="progress" id="progress" aria-hidden="true"></div><div class="mast"><span><a href="https://cold.fyi">cold.fyi</a> / <a href="/">Street Code</a></span><a class="find-l" href="/#find">Search</a><button class="theme-btn" id="theme-btn" type="button">Lights up</button></div>
 <header class="hero"><div class="case-id">Field guide · Deep dive No. 4 · Updated October 2026</div>
     <div class="sign"><span class="arrow">&#8595;</span><h1><span>Street</span> <span class="file">Code</span></h1>
       <div class="marks"><span style="background:#e2231a">E</span><span style="background:#ffd100;--r:1.5deg">G</span><span style="background:#f47b20;--r:-1deg">TEL</span><span style="background:#1f6fd1;--r:2deg;color:#fff">W</span><span style="background:#2e9e4f;--r:-2.5deg;color:#fff">S</span><span style="background:#ff7fb4;--r:1deg">SURVEY</span></div></div><p class="dek">A field guide to the street: what the spray paint means, why that hydrant has a green cap, who stamped the sidewalk, what the blue dot in the road is for, what&#x27;s bolted to the utility pole and what the sticker on the back of the stop sign says. Identification first, sources for everything, Boston as the worked example and the rest of the world alongside.</p>
 <ul class="labels" aria-label="What's inside"><li><b>44,885</b>words in 22 sections</li><li><b>345</b>cited sources</li><li><b>179</b>terms defined</li><li><b>110</b>dates</li><li><b>206</b>things in the lookup</li></ul>
+<!--find--><section class="find" id="find"><h2>What did you notice?</h2><div class="fbox"><label class="fsr" for="fq">Search the guide</label><input id="fq" type="search" placeholder="Describe it badly" autocomplete="off" enterkeyhint="search"><button type="button" id="fr">Surprise me</button></div><ol id="fo" hidden></ol><p id="fs" role="status" class="fsr"></p><ul id="fn"><li><a href="/paint/#what-do-the-colors-mean">Someone sprayed orange arrows on my sidewalk</a></li><li><a href="/hydrants/#what-does-a-blue-reflector-in-the-road-mean">There&#x27;s a blue dot in the road</a></li><li><a href="/hydrants/#what-do-the-colors-on-a-fire-hydrant-mean">The hydrant has a green top</a></li><li><a href="/lids-grates/#what-are-the-purple-glass-circles-in-the-sidewalk">Purple glass in the sidewalk</a></li><li><a href="/utility-poles/#why-is-there-a-coil-of-cable-hanging-on-the-line-fiber-snowshoes">A coil of cable, up on the wire</a></li><li><a href="/curbs/#what-are-the-bumps-at-the-bottom-of-a-curb-ramp-called">Yellow bumps at the corner</a></li><li><a href="/sidewalks/#why-is-there-a-name-or-a-date-stamped-in-the-sidewalk">A date stamped in the concrete</a></li><li><a href="/manhole-covers/#why-are-japan-s-manhole-covers-so-decorative">The manhole is a work of art</a></li><li><a href="/signal-gear/#what-is-the-blue-light-on-top-of-a-traffic-light">A blue light on the traffic light</a></li><li><a href="/road-lines/#what-are-the-grooves-that-buzz-when-you-drift">The road buzzed at me</a></li><li><a href="/fire-hardware/#what-is-the-small-black-box-by-a-building-door">A tiny black box by the door</a></li><li><a href="/survey-marks/#what-is-the-round-brass-disk-in-the-sidewalk">A brass disk that says do not disturb</a></li></ul></section><!--/find-->
 <section class="paths" aria-labelledby="paths-h"><h2 id="paths-h">Read it your way</h2><div class="path-list"><div class="path"><b>Saw something specific</b><p>Start with the lookup and the color decoders.</p><a href="/lookup/">Lookup</a><a href="/paint/">Spray paint</a><a href="/hydrants/">Hydrants</a><a href="/manhole-covers/">Manhole covers</a></div><div class="path"><b>About to dig</b><p>Paint marks, flags, survey pins and the lids you must not cover.</p><a href="/paint/">Spray paint</a><a href="/survey-marks/">Survey marks</a><a href="/lids-grates/">Lids and grates</a><a href="/curbs/">Curbs</a></div><div class="path"><b>Walk, bike or drive</b><p>Lines, crossings, signals and signs.</p><a href="/road-lines/">Road lines</a><a href="/crosswalks/">Crosswalks</a><a href="/signal-gear/">Signal gear</a><a href="/signs/">Signs</a></div><div class="path"><b>Collector or photographer</b><p>Covers, sign fonts, stamps and street archaeology.</p><a href="/manhole-covers/">Manhole covers</a><a href="/sign-codes/">Sign codes</a><a href="/sidewalks/">Sidewalks</a><a href="/survey-marks/">Survey marks</a></div><div class="path"><b>Works on the street</b><p>Poles, fire hardware, work zones and cabinets.</p><a href="/utility-poles/">Utility poles</a><a href="/fire-hardware/">Fire hardware</a><a href="/work-zones/">Work zones</a><a href="/signal-gear/">Signal gear</a></div><div class="path"><b>In Boston</b><p>The worked example: boxes, brick, gas lamps and covers.</p><a href="/boston/">Boston</a><a href="/fire-hardware/">Fire hardware</a><a href="/manhole-covers/">Manhole covers</a><a href="/sidewalks/">Sidewalks</a></div></div></section></header>
 <div class="col lede"><p>Every city street is covered in writing. Some of it is meant for you: the stop sign, the crosswalk, the parking rules. Most of it is meant for someone else - a locator telling an excavator where the gas main runs, a surveyor leaving a point that will outlast the building next to it, a fire crew looking for the nearest hydrant in the dark, a lineworker who needs to know which pole is which. It is written in paint, cast iron, stamped brass, retroreflective film and brick, and almost none of it comes with a caption.</p>
 <p>This guide is the caption. Start with <a href="/lookup/">the lookup</a> below if you saw something specific and want to know what it is. Or read a section straight through: <a href="/paint/">paint</a> and <a href="/survey-marks/">survey marks</a>, <a href="/hydrants/">hydrants</a> and <a href="/fire-hardware/">fire hardware</a>, <a href="/manhole-covers/">covers</a> and <a href="/lids-grates/">lids</a>, <a href="/road-lines/">lines</a> and <a href="/crosswalks/">crossings</a>, <a href="/utility-poles/">poles</a> and <a href="/signal-gear/">signals</a>, <a href="/signs/">signs</a> and <a href="/sign-codes/">sign codes</a>, <a href="/curbs/">curbs</a> and <a href="/sidewalks/">sidewalks</a>, <a href="/boston/">Boston</a>, and the temporary stuff in <a href="/work-zones/">work zones</a>. Each item starts with what you see, then what it is, who put it there, whether it matters to you, and how it differs in other countries.</p>
@@ -676,4 +696,54 @@ em:first-child{color:var(--muted)}
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { cbtn.textContent = "Copied"; }, sel); else sel();
   });
 })();
+</script><script id="find-js">/* search: built for people who can't name the thing. Loads its text on first use. */
+  (function () {
+    var $ = function (id) { return document.getElementById(id); }, norm = function (s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+    var q = $("fq"), out = $("fo"), wall = $("fn"), say = $("fs"), rnd = $("fr"), data = null, wait = null;
+    if (!q) return;
+    var STOP = {}; "a an the of in on at to is it its was were are be do does did and or that this there thing things what why how when who where which my i you they he she so with for from some something one have has had like about because can".split(" ").forEach(function (w) { STOP[w] = 1; });
+    function stem(w) { return w.replace(/'s$/, "").replace(/(ing|ed|es|s)$/, function (m) { return w.length - m.length > 2 ? "" : m; }); }
+    function words(s) { return norm(s).replace(/[^a-z0-9']+/g, " ").trim().split(" ").filter(Boolean); }
+    function load() {
+      if (!wait) wait = fetch("/finds.json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+        d.forEach(function (x) { x.h = words(x.heading).map(stem); x.a = words(x.also).map(stem); x.t = words(x.text).map(stem); }); data = d; return d;
+      }).catch(function (e) { wait = null; throw e; });
+      return wait;
+    }
+    function hit(list, w) { var n = 0; for (var i = 0; i < list.length; i++) if (list[i] === w || (w.length > 3 && list[i].indexOf(w) === 0)) n++; return n; }
+    function find(text) {
+      var raw = words(text), ws = raw.filter(function (w) { return !STOP[w]; }); if (!ws.length) ws = raw; ws = ws.map(stem);
+      if (!ws.length) return [];
+      var df = ws.map(function (w) { return data.filter(function (x) { return hit(x.h, w) || hit(x.a, w) || hit(x.t, w); }).length; });
+      return data.map(function (x) {
+        var s = 0, got = 0;
+        ws.forEach(function (w, i) { var v = 9 * Math.min(1, hit(x.h, w)) + 8 * Math.min(1, hit(x.a, w)) + Math.min(3, hit(x.t, w)); if (v) { got++; s += v * Math.log(1 + data.length / df[i]); } });
+        return { x: x, s: s * Math.pow(got / ws.length, 1.5), ws: ws };
+      }).filter(function (r) { return r.s > 0; }).sort(function (a, b) { return b.s - a.s; }).filter(function (r, i, l) { return i < 2 || r.s > l[0].s * 0.3; }).slice(0, 6);
+    }
+    window.guideFind = function (t) { return load().then(function () { return find(t).map(function (r) { return { heading: r.x.heading, url: r.x.url }; }); }); };
+    function snip(r) {
+      var ss = r.x.text.match(/[^.?!]+[.?!]*/g) || [r.x.text], best = 0, top = -1;
+      ss.forEach(function (t, i) { var ts = words(t).map(stem), n = r.ws.filter(function (w) { return hit(ts, w); }).length; if (n > top) { top = n; best = i; } });
+      var t = ss.slice(best, best + 2).join("").trim(); return t.length > 190 ? t.slice(0, 187).replace(/\s\S*$/, "") + "..." : t;
+    }
+    function put(el, text, ws) { text.split(/(\s+)/).forEach(function (p) { var w = words(p).map(stem)[0]; if (w && ws.some(function (k) { return hit([w], k); })) { var m = document.createElement("mark"); m.textContent = p; el.appendChild(m); } else el.appendChild(document.createTextNode(p)); }); }
+    function show() {
+      var t = q.value.trim();
+      if (!t) { out.hidden = true; wall.hidden = false; say.textContent = ""; return; }
+      load().then(function () {
+        if (q.value.trim() !== t) return;
+        var rs = find(t); out.textContent = "";
+        rs.forEach(function (r) { var li = document.createElement("li"), a = document.createElement("a"), b = document.createElement("b"), s = document.createElement("span"); a.href = r.x.url; b.textContent = r.x.heading; put(s, snip(r), r.ws); a.appendChild(b); a.appendChild(s); li.appendChild(a); out.appendChild(li); });
+        if (!rs.length) { var li = document.createElement("li"); li.textContent = "Nothing matches that. Try one plain word for what you saw or heard."; li.style.padding = "1rem 0"; out.appendChild(li); }
+        if (!/^deepdive/.test(location.hostname)) { var l2 = document.createElement("li"), a2 = document.createElement("a"); l2.className = "fa"; a2.href = "https://deepdive.cold.fyi/#q-" + encodeURIComponent(t); a2.textContent = "Search every guide"; l2.appendChild(a2); out.appendChild(l2); }
+        out.hidden = false; wall.hidden = rs.length > 0; say.textContent = rs.length + " results";
+      }).catch(function () { out.textContent = ""; var li = document.createElement("li"); li.textContent = "Search didn't load. Check your connection and type again."; li.style.padding = "1rem 0"; out.appendChild(li); out.hidden = false; });
+    }
+    q.addEventListener("input", show); q.addEventListener("focus", function () { load().catch(function () {}); });
+    q.addEventListener("keydown", function (e) { if (e.key === "Enter") { var a = out.querySelector("a"); if (a && !out.hidden) location.href = a.href; } });
+    rnd.addEventListener("click", function () { load().then(function (d) { location.href = d[Math.floor(Math.random() * d.length)].url; }).catch(function () { location.href = "/all/"; }); });
+    function jump() { if (location.hash === "#find") setTimeout(function () { q.focus(); }, 60); } jump(); window.addEventListener("hashchange", jump);
+    if (q.value) show();
+  })();
 </script></body></html>

@@ -63,3 +63,6 @@ A cited field guide (345 sources, about 44,885 words) to everything visible on a
 - Why are bike lanes painted green? Green pavement highlights bike space, mainly where bikes and cars cross paths. It was allowed from April 15, 2011 under FHWA Interim Approval IA-14 and is now part of the MUTCD 11th edition.
 - Do Boston fire alarm boxes still work? Yes. As of April 2026 Boston had about 1,250 street boxes in service, which send their number by telegraph to the Fire Alarm Office on the Fenway. They were used during 911 outages in 2018 and 2024.
 - Is every intersection a crosswalk? In most US states, yes: the Uniform Vehicle Code defines a crosswalk at an intersection as the extension of the sidewalk across the road whether or not it is marked. A midblock crosswalk exists only where it is painted, and definitions vary by state.
+
+## Search data
+- Every passage with its heading, link and plain text: https://streetcode.cold.fyi/finds.json
